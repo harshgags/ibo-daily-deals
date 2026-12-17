@@ -1,6 +1,6 @@
 # 🔥 Daily Top 5 IBO Deals (Pincode: 560048 | Min ₹40)
 
-*Last updated: 16 Dec 2026, 09:41 AM IST*
+*Last updated: 17 Dec 2026, 09:40 AM IST*
 
 | # | Discount | Product | Price | Link |
 |---|---|---|---|---|
@@ -16,6 +16,6 @@
 - **Power Tools** → Sorted: True | Scanned: 20
 - **Hand Tools** → Sorted: True | Scanned: 20
 - **Drill Driver** → Sorted: False | Scanned: 5
-- **Small Domestic Appliances** → Sorted: False | Scanned: 20
+- **Small Domestic Appliances** → Sorted: False | Scanned: 4
 - **LED Bulb** → Sorted: False | Scanned: 20
 - **Switches and Sockets** → Sorted: True | Scanned: 20
